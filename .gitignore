@@ -1,0 +1,6 @@
+# Documentation-only repository. Git ignore rules do not block force-added or already tracked files.
+/*
+!/README.md
+!/README.ar.md
+!/NOTICE.md
+!/.gitignore
